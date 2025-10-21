@@ -210,9 +210,11 @@ pulumi.export("cdnURL", pulumi.Output.concat("https://", cdn.domain_name))
 ---
 
 ## 🎉 Check It Out Live
-After deploying, here’s where you can see my work in action:
-- **Diary:** [https://d33ejg1jsmvn6g.cloudfront.net/index.html](https://d33ejg1jsmvn6g.cloudfront.net/index.html) – My personal story with Pulumi.
-- **Tutorial:** [https://d33ejg1jsmvn6g.cloudfront.net/tutorial.html](https://d33ejg1jsmvn6g.cloudfront.net/tutorial.html) – The step-by-step guide to replicate it.
+After deploying with Pulumi, you'll get CloudFront URLs for:
+- **Diary** (`index.html`) – My personal story with Pulumi.
+- **Tutorial** (`tutorial.html`) – The step-by-step guide to replicate it.
+
+The URLs will be displayed in the Pulumi output after running `pulumi up`.
 
 
 ---

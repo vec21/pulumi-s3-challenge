@@ -172,3 +172,24 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+# Security - Sensitive files
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*credentials*.csv
+*credentials*.json
+*.env.local
+*.env.production
+.aws/credentials
+.aws/config
+*secret*
+*token*
+*.backup
+
+# Pulumi state and secrets
+Pulumi.*.yaml.bak
+*Pulumi.*.yaml.secret
